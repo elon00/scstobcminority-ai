@@ -1,4 +1,4 @@
-# SC-ST-OBC Minority AI: Algorithmic Equity & Demographic Parity Runtime
+# SC-ST-OBC Minority AI: Algorithmic Equity & Demographic Parity Runtime (SCSTOBCMinority AI)
 
 **Maintainer**: Martin Luther (elon00)  
 **Standard**: Statistical Parity & Equalized Odds Invariant Bounds  
