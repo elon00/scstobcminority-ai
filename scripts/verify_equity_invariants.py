@@ -1,4 +1,6 @@
-import hashlib, time
+import hashlib
+import time
+
 
 def verify_demographic_parity():
     t0 = time.perf_counter()
